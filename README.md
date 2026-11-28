@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner (Opsional: Ganti teks setelah 'text=' sesuai nama/tagline Anda) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=180&section=header&text=Halo,%20Saya%20[Nama%20Lengkap%20Anda]!&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fresh%20Graduate%20S1%20Teknik%20Informatika%20(S.Kom)%20|%20Software%20Developer&descAlignY=60&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=180&section=header&text=Halo,%20Saya%20[Mathias Rekyan Arka Nugroho]!&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fresh%20Graduate%20S1%20Teknik%20Informatika%20(S.Kom)%20|%20Software%20Developer&descAlignY=60&descSize=16" width="100%" />
 
 <!-- Dynamic Typing SVG -->
 <a href="https://git.io/typing-svg">
