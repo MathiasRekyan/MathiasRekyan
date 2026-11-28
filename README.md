@@ -11,11 +11,8 @@
 <br/>
 
 <!-- Social & Contact Badges -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/username-anda)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-anda.com)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emailanda@gmail.com)
-[![CV / Resume](https://img.shields.io/badge/Lihat_CV-10B981?style=for-the-badge&logo=read-the-docs&logoColor=white)](https://link-cv-anda.com)
-
 </div>
 
 ---
@@ -24,11 +21,10 @@
 
 Lulusan baru **S1 Teknik Informatika (`S.Kom`)** dengan minat kuat dalam membangun perangkat lunak yang bersih, fungsional, dan mudah digunakan. Selama masa studi, saya terbiasa mengubah kebutuhan sistem menjadi aplikasi nyata—mulai dari perancangan basis data, pengembangan API, hingga antarmuka pengguna yang responsif.
 
-- 🎓 **Pendidikan:** S1 Teknik Informatika (S.Kom) — *[Nama Universitas Anda]*
+- 🎓 **Pendidikan:** S1 Teknik Informatika (S.Kom) — *Universitas Duta Bangsa*
 - 💼 **Status:** `Open to Work` (Full-time, Internship, atau Project-based)
 - 🎯 **Minat Utama:** Full-Stack Web Development, Backend Engineering, & Software Architecture
-- 🌱 **Sedang Dipelajari:** *[Contoh: Docker, Next.js, atau Cloud Deployment]*
-- ⚡ **Fun Fact:** *[Contoh: Lebih produktif ngoding ditemani kopi hitam / Suka eksplorasi desain UI minimalis]*
+- 🌱 **Sedang Dipelajari:** *Vercel, Rest-API, Svelte, Golang*
 
 ---
 
