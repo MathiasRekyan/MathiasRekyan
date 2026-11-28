@@ -12,7 +12,7 @@
 
 <!-- Social & Contact Badges -->
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-anda.com)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emailanda@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mathiasrekyan@gmail.com)
 </div>
 
 ---
@@ -57,5 +57,5 @@ Berikut adalah teknologi yang sering saya gunakan dalam mengerjakan proyek:
 ---
 
 <div align="center">
-  <i>💡 Tertarik berdiskusi tentang peluang kerja, kolaborasi proyek, atau teknologi? Jangan ragu untuk menghubungi saya melalui LinkedIn atau Email di atas!</i>
+  <i>💡 Tertarik berdiskusi tentang peluang kerja, kolaborasi proyek, atau teknologi? Jangan ragu untuk menghubungi saya melalui Email di atas!</i>
 </div>
